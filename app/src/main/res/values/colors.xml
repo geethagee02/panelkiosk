@@ -1,0 +1,9 @@
+<resources>
+    <color name="panel_bg">#0B1016</color>
+    <color name="panel_surface">#131B24</color>
+    <color name="panel_text">#E6EDF3</color>
+    <color name="panel_muted">#8B98A5</color>
+    <color name="panel_ok">#3FB950</color>
+    <color name="panel_warn">#D29922</color>
+    <color name="panel_bad">#F85149</color>
+</resources>

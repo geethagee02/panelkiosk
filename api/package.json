@@ -1,0 +1,13 @@
+{
+  "name": "panelkiosk-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tiny event API for the PanelKiosk Android sample (Node + node:sqlite, no dependencies).",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "author": "Geetha M"
+}

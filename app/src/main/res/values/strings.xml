@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PanelKiosk</string>
+    <string name="sync_unknown">API: checking…</string>
+</resources>
